@@ -4590,6 +4590,11 @@ function renderRankingBlock() {
   `;
 }
 
+function openRoute(slug) {
+  clearTournamentProgress();
+  window.location.href = "/" + slug;
+}
+
 function renderStartScreen() {
   return `
     <div class="start-screen hero-screen">
@@ -4602,9 +4607,12 @@ function renderStartScreen() {
       </p>
 
       <div class="mode-buttons">
-        <button class="main-btn hero-btn" onclick="clearTournamentProgress(); window.location.href='/general'">MÚSICAS GERAIS 🎶</button>
-<button class="main-btn hero-btn" onclick="clearTournamentProgress(); window.location.href='/international'">MÚSICAS INTERNACIONAIS 🌎</button>
-<button class="main-btn hero-btn" onclick="clearTournamentProgress(); window.location.href='/brazil'">MÚSICAS BRASILEIRAS 🔥</button>
+        ${SoundClashEditions.ROUTES.map(r => `<button class="main-btn hero-btn" onclick="openRoute('${r.slug}')">${r.label} ${r.emoji}</button>`).join("")}
+      </div>
+
+      <h2 class="editions-title">Edições especiais</h2>
+      <div class="edition-buttons">
+        ${SoundClashEditions.EDITIONS.map(r => `<button class="edition-btn" onclick="openRoute('${r.slug}')"><span>${r.emoji}</span> ${r.name}</button>`).join("")}
       </div>
 
       <div class="home-ranking-wrap">
@@ -4853,18 +4861,8 @@ function startGame(mode = 'general') {
   currentMode = mode;
 
   let selectedTracks = tracks;
-
-  if (mode === 'brazil') {
-    const brazilTracks = tracks.filter(track => track.mode === 'brazil');
-    if (brazilTracks.length > 1) {
-      selectedTracks = brazilTracks;
-    }
-  } else if (mode === 'international') {
-    const internationalTracks = tracks.filter(track => track.mode === 'international');
-    if (internationalTracks.length > 1) {
-      selectedTracks = internationalTracks;
-    }
-  }
+  const picked = window.SoundClashEditions ? SoundClashEditions.select(mode, tracks) : tracks;
+  if (picked.length > 1) selectedTracks = picked;
 
   const shuffled = uniqueTracks(shuffle(selectedTracks));
 const limited = shuffled.slice(0, 128);
@@ -4969,7 +4967,7 @@ let shareFile = null;
 let shareFileFor = "";
 
 function shareUrl() {
-  const mode = ["brazil", "international", "general"].includes(currentMode) ? currentMode : "general";
+  const mode = window.SoundClashEditions && SoundClashEditions.has(currentMode) ? currentMode : "general";
   return `https://${window.SoundClashCard ? SoundClashCard.SITE : "soundclash.site"}/${mode}`;
 }
 
@@ -4987,7 +4985,7 @@ async function prepareShareImage() {
   const key = `${champion.title}__${champion.artist}__${currentMode}`;
   if (shareFile && shareFileFor === key) return shareFile;
   try {
-    const canvas = await SoundClashCard.draw({ champion, finalsHistory, mode: currentMode });
+    const canvas = await SoundClashCard.draw({ champion, finalsHistory, mode: currentMode, label: window.SoundClashEditions ? SoundClashEditions.label(currentMode) : null });
     const blob = await SoundClashCard.toBlob(canvas);
     if (!blob) return null;
     shareFile = new File([blob], "soundclash-campeao.png", { type: "image/png" });
@@ -5066,24 +5064,17 @@ function undoMove() {
   render();
 }
 
+function routeFromPath() {
+  const slug = window.location.pathname.toLowerCase().replace(/^\/+|\/+$/g, "").replace(/\.html$/, "");
+  return window.SoundClashEditions && SoundClashEditions.has(slug) ? slug : null;
+}
+
 function handleRoute() {
-  const path = window.location.pathname.toLowerCase();
-
-  if (path === "/general") {
-    startGame("general");
+  const slug = routeFromPath();
+  if (slug) {
+    startGame(slug);
     return;
   }
-
-  if (path === "/international") {
-    startGame("international");
-    return;
-  }
-
-  if (path === "/brazil") {
-    startGame("brazil");
-    return;
-  }
-
   render();
 }
 
@@ -5144,12 +5135,7 @@ function clearTournamentProgress() {
   localStorage.removeItem(TOURNAMENT_PROGRESS_KEY);
 }
 
-const path = window.location.pathname.toLowerCase();
-const routeMode =
-  path === "/brazil" ? "brazil" :
-  path === "/international" ? "international" :
-  path === "/general" ? "general" :
-  null;
+const routeMode = routeFromPath();
 
 const hasSavedProgress = loadTournamentProgress();
 

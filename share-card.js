@@ -150,7 +150,7 @@
     return y + h;
   }
 
-  async function draw({ champion, finalsHistory = {}, mode }) {
+  async function draw({ champion, finalsHistory = {}, mode, label }) {
     await logoReady;
     const canvas = document.createElement("canvas");
     canvas.width = W;
@@ -171,7 +171,7 @@
     // Kicker
     ctx.fillStyle = "#c4b5fd";
     ctx.font = `bold 34px ${FONT}`;
-    const kicker = `MINHA COPA · ${MODE_LABEL[mode] || "SOUNDCLASH"}`;
+    const kicker = `MINHA COPA · ${label || MODE_LABEL[mode] || "SOUNDCLASH"}`;
     ctx.fillText(ellipsize(ctx, kicker, W - 160), W / 2, 330);
 
     // Trophy + champion
