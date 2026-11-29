@@ -4700,6 +4700,7 @@ function renderWinnerScreen() {
         <button class="main-btn" onclick="downloadChampionImage()">BAIXAR IMAGEM</button>
         <button class="main-btn" onclick="startGame()">NOVA COPA</button>
       </div>
+      <p id="shareStatus" class="share-status" aria-live="polite"></p>
 
       ${renderRankingBlock()}
     </div>
@@ -4827,6 +4828,7 @@ function render() {
 
   if (champion) {
     game.innerHTML = renderWinnerScreen();
+    prepareShareImage();
     return;
   }
 
@@ -4960,65 +4962,97 @@ function chooseTrackByIndex(index) {
   chooseTrack(track);
 }
 
-async function generateChampionImage() {
-  const card = document.querySelector(".share-card");
-  if (!card || typeof html2canvas === "undefined") {
-    alert("Erro ao gerar imagem.");
+/* ---------- Share result ---------- */
+// The image is drawn by share-card.js and prepared as soon as the winner screen opens,
+// so tapping "Compartilhar" can open the phone's share sheet right away.
+let shareFile = null;
+let shareFileFor = "";
+
+function shareUrl() {
+  const mode = ["brazil", "international", "general"].includes(currentMode) ? currentMode : "general";
+  return `https://${window.SoundClashCard ? SoundClashCard.SITE : "soundclashbr.vercel.app"}/${mode}`;
+}
+
+function shareText() {
+  return `🏆 Meu campeão no SoundClash: ${champion.title} — ${champion.artist}\nDuvido você escolher o seu! 👉 ${shareUrl()}`;
+}
+
+function setShareStatus(message) {
+  const status = document.getElementById("shareStatus");
+  if (status) status.textContent = message;
+}
+
+async function prepareShareImage() {
+  if (!champion || !window.SoundClashCard) return null;
+  const key = `${champion.title}__${champion.artist}__${currentMode}`;
+  if (shareFile && shareFileFor === key) return shareFile;
+  try {
+    const canvas = await SoundClashCard.draw({ champion, finalsHistory, mode: currentMode });
+    const blob = await SoundClashCard.toBlob(canvas);
+    if (!blob) return null;
+    shareFile = new File([blob], "soundclash-campeao.png", { type: "image/png" });
+    shareFileFor = key;
+    return shareFile;
+  } catch {
     return null;
   }
+}
 
-  card.classList.add("export-mode");
-
-  const canvas = await html2canvas(card, {
-    scale: 2,
-    backgroundColor: null
-  });
-
-  card.classList.remove("export-mode");
-
-  return canvas.toDataURL("image/png");
+function saveFile(file) {
+  const url = URL.createObjectURL(file);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = file.name;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 async function downloadChampionImage() {
-  const dataUrl = await generateChampionImage();
-  if (!dataUrl || !champion) return;
-
-  const link = document.createElement("a");
-  link.href = dataUrl;
-  link.download = `soundclash-${champion.title}.png`;
-  link.click();
+  if (!champion) return;
+  const file = await prepareShareImage();
+  if (!file) {
+    setShareStatus("Não foi possível gerar a imagem.");
+    return;
+  }
+  saveFile(file);
+  setShareStatus("Imagem salva!");
 }
 
 async function shareChampion() {
   if (!champion) return;
+  const text = shareText();
+  const file = shareFile || await prepareShareImage();
 
-  const text = `🎵 Meu campeão no SoundClash foi: ${champion.title} - ${champion.artist}`;
-  const dataUrl = await generateChampionImage();
-
-  if (!dataUrl) {
-    alert("Não foi possível gerar a imagem.");
-    return;
+  // Phones: image + text straight to WhatsApp, Instagram, etc.
+  if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+    try {
+      await navigator.share({ files: [file], text });
+      return;
+    } catch (error) {
+      if (error && error.name === "AbortError") return;
+    }
+  }
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: "SoundClash", text });
+      return;
+    } catch (error) {
+      if (error && error.name === "AbortError") return;
+    }
   }
 
-  const response = await fetch(dataUrl);
-  const blob = await response.blob();
-  const file = new File([blob], "soundclash-campeao.png", { type: "image/png" });
-
-  if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
-    navigator.share({
-      title: "SoundClash",
-      text,
-      files: [file]
-    }).catch(() => {});
-    return;
+  // Computers: save the image and copy the text.
+  if (file) saveFile(file);
+  try {
+    await navigator.clipboard.writeText(text);
+    setShareStatus("Imagem salva e texto copiado. É só colar no WhatsApp!");
+  } catch {
+    setShareStatus(file ? "Imagem salva!" : "Não foi possível compartilhar.");
   }
-
-  const link = document.createElement("a");
-  link.href = dataUrl;
-  link.download = "soundclash-campeao.png";
-  link.click();
 }
- 
+
 function undoMove() {
   if (!undoAvailable || !lastState) return;
 
