@@ -1068,3 +1068,11 @@ iframe {
     display: none;
   }
 }
+
+.share-status {
+  min-height: 20px;
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #c4b5fd;
+  text-align: center;
+}
