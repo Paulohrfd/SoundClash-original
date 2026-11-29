@@ -675,18 +675,6 @@ const tracks = [
   embed: "https://open.spotify.com/embed/track/1nvDNQ2ZupfKmCDTfdQwnm",
   mode: "brazil"
   },
-    {
-  title: "Ficar Por Ficar",
-  artist: "Forró da Brucelose & Gilson Neto",
-  embed: "https://open.spotify.com/embed/track/47N8LdgG7I4H0sCSGtrKlP",
-  mode: "brazil"
-  },
-  {
-  title: "Ficar Por Ficar",
-  artist: "Forró da Brucelose & Gilson Neto",
-  embed: "https://open.spotify.com/embed/track/47N8LdgG7I4H0sCSGtrKlP",
-  mode: "brazil"
-  },
   {
   title: "redrum",
   artist: "21 Savage",
@@ -2832,7 +2820,7 @@ const tracks = [
   {
     title: "Aquarela Luz",
     artist: "Dada Yute, Matuê e Rael",
-    embed: "  https://open.spotify.com/embed/track/5XTShiHeVnUbzSVNRRFvfV",
+    embed: "https://open.spotify.com/embed/track/5XTShiHeVnUbzSVNRRFvfV",
     mode: "brazil"
   },
   {
@@ -3208,12 +3196,6 @@ const tracks = [
     mode: "brazil"
   },
   {
-    title: "Desabafo / Deixa Eu Dizer",
-    artist: "Marcelo D2 e Claudia",
-    embed: "https://open.spotify.com/embed/track/5GCz9BOkt17aI6ZOR3EiUl",
-    mode: "brazil"
-  },
-  {
     title: "Zorro do Asfalto",
     artist: "Hungria",
     embed: "https://open.spotify.com/embed/track/4Wg06OxzVbuDp9aFzS5nm4",
@@ -3408,7 +3390,7 @@ const tracks = [
   {
     title: "Só Os Loucos Sabem",
     artist: "Charlie Brown Jr.",
-    embed: "https://open.spotify.com/embed/track/3nI0piSOxAik2RCpHGloB7?",
+    embed: "https://open.spotify.com/embed/track/3nI0piSOxAik2RCpHGloB7",
     mode: "brazil"
   },
   {
@@ -3745,12 +3727,6 @@ const tracks = [
   title: "Kenny G",
   artist: "Matuê",
   embed: "https://open.spotify.com/embed/track/3MkdA6vwF0ifRl86yzTlJW",
-  mode: "brazil"
-},
-{
-  title: "Máquina do Tempo",
-  artist: "Matuê",
-  embed: "https://open.spotify.com/embed/track/5oI9blwsXC8AkTWw6wASY8",
   mode: "brazil"
 },
 {
@@ -4455,7 +4431,607 @@ const tracks = [
   embed: "https://open.spotify.com/embed/track/7mitXLIMCflkhZiD34uEQI",
   mode: "international"
 },
-
+  // Top 50 Spotify Brasil e Global (semana de 26/11/2026)
+  {
+    title: "Pós - Ao Vivo",
+    artist: "Felipe e Rodrigo",
+    embed: "https://open.spotify.com/embed/track/1uDn0nbzeGPVw97jp7SvzR",
+    mode: "brazil"
+  },
+  {
+    title: "Postinho de Gasolina",
+    artist: "João Gustavo e Murilo, Grelo",
+    embed: "https://open.spotify.com/embed/track/4RuRAwMmuBxw4QsKeFVhxh",
+    mode: "brazil"
+  },
+  {
+    title: "Eu Me Rendo - Ao Vivo",
+    artist: "Felipe e Rodrigo",
+    embed: "https://open.spotify.com/embed/track/2hxXNu9FBZwcGQ6FnECOVH",
+    mode: "brazil"
+  },
+  {
+    title: "Geme Baixo",
+    artist: "MC Jvila, Menor MC, Honaiser, DJ Dael, DJ JOÃO PEREIRA, G.A, Galdino",
+    embed: "https://open.spotify.com/embed/track/1YHEv0Afxh1TqrnuWtBENJ",
+    mode: "brazil"
+  },
+  {
+    title: "Flash (Minha Mente)",
+    artist: "Hugo & Guilherme, Zé Vaqueiro",
+    embed: "https://open.spotify.com/embed/track/4mTwKZPVhgWs6olQWxtUEG",
+    mode: "brazil"
+  },
+  {
+    title: "Mega Hair - Ao Vivo",
+    artist: "Netto Brito, Luan Pereira",
+    embed: "https://open.spotify.com/embed/track/6ad36mVIDEoBOwhnlnjhcl",
+    mode: "brazil"
+  },
+  {
+    title: "Aproveita Que Eu Tô Brigado - Ao Vivo",
+    artist: "NATTAN, Zé Vaqueiro",
+    embed: "https://open.spotify.com/embed/track/6bpIrlJ06Fb6amL5M9djmi",
+    mode: "brazil"
+  },
+  {
+    title: "Cadeira Cativa - Ao Vivo",
+    artist: "Zé Neto & Cristiano",
+    embed: "https://open.spotify.com/embed/track/7gx504HCEsTgxmyPNov5Lh",
+    mode: "brazil"
+  },
+  {
+    title: "Eu Não Sou Terapia - Ao Vivo",
+    artist: "Danilo e Davi",
+    embed: "https://open.spotify.com/embed/track/43M2EwcFfSxthlO3E58Men",
+    mode: "brazil"
+  },
+  {
+    title: "Puxa o Lança",
+    artist: "MC Jvila, KayBlack, Veigh, Vulgo FK, Honaiser, Nagalli, Stick, Toledo",
+    embed: "https://open.spotify.com/embed/track/5nzn9neUXxZhv0WPYMbBQw",
+    mode: "brazil"
+  },
+  {
+    title: "DESFILE BÉLICO",
+    artist: "TOKIODK, Pietro Zucaratto",
+    embed: "https://open.spotify.com/embed/track/5zghRet0cSO1q8HW5KOrr5",
+    mode: "brazil"
+  },
+  {
+    title: "Ignora (Ao Vivo)",
+    artist: "Felipe e Rodrigo",
+    embed: "https://open.spotify.com/embed/track/7dNXSf4lS30n1lBfFavQK5",
+    mode: "brazil"
+  },
+  {
+    title: "Ta Pedindo Toma",
+    artist: "MC Leozinho ZS, MC Murilo MT, Mc DR, DJ JHOW BEATS, MC RN do Capão, Mc Pelourinho",
+    embed: "https://open.spotify.com/embed/track/5GAAx9l33gDaECUMPcEP7y",
+    mode: "brazil"
+  },
+  {
+    title: "Fala Pra Sua Saudade - Ao Vivo",
+    artist: "Felipe e Rodrigo",
+    embed: "https://open.spotify.com/embed/track/3DTAv7UcST4AdKr2U8uYsU",
+    mode: "brazil"
+  },
+  {
+    title: "Eu Te Seguro - Ao Vivo",
+    artist: "Panda, MJ Records",
+    embed: "https://open.spotify.com/embed/track/4V2rUOmaevK0C1bKAkeFf5",
+    mode: "brazil"
+  },
+  {
+    title: "Cuida do Pet",
+    artist: "Oldilla, Mc Iguinho Ct, MC Willian, Aaron Modesto, Mc Negão Original, DU'L, Dj Aladin GDB",
+    embed: "https://open.spotify.com/embed/track/2gbEvM5IwVIwJFpTVPUXV5",
+    mode: "brazil"
+  },
+  {
+    title: "Peão Todo Tatuado",
+    artist: "Jeninho, Mariana Fagundes",
+    embed: "https://open.spotify.com/embed/track/1wrA9K1P177mkPNt9BB2OZ",
+    mode: "brazil"
+  },
+  {
+    title: "Nada Pra Fazer (Casa das P*)",
+    artist: "MC GP, MC Meno K, Mc IG, Brenninho VJ, Aaron Modesto, DJ Glenner, MC Jvila, MC Ryan SP",
+    embed: "https://open.spotify.com/embed/track/7DshyZBWSsQRzn4EdpJcyI",
+    mode: "brazil"
+  },
+  {
+    title: "Um Peão Desse",
+    artist: "CountryBeat, Mari Fernandez",
+    embed: "https://open.spotify.com/embed/track/1p2YiVHqQQB1ECpKiv9ZeN",
+    mode: "brazil"
+  },
+  {
+    title: "Oi, Tudo Bem? - Ao Vivo",
+    artist: "Zé Neto & Cristiano",
+    embed: "https://open.spotify.com/embed/track/3pun5KW0ZTtZSNtd38s0na",
+    mode: "brazil"
+  },
+  {
+    title: "Eu Duvido - Ao Vivo",
+    artist: "Guilherme & Benuto, Panda",
+    embed: "https://open.spotify.com/embed/track/3YppiISUkHejCcxEF75Tql",
+    mode: "brazil"
+  },
+  {
+    title: "Mentira ou Verdade",
+    artist: "DJ Biel do Furduncinho, MC Jvila",
+    embed: "https://open.spotify.com/embed/track/71LFe32b7ne58NiL1jvwmp",
+    mode: "brazil"
+  },
+  {
+    title: "Ritmo Era Uma Vez (Fantasy)",
+    artist: "MC VN Cria, MC BF, DJ Oreia 074",
+    embed: "https://open.spotify.com/embed/track/3GZfGZMwHkXFGTvRjCSXNb",
+    mode: "brazil"
+  },
+  {
+    title: "Só Com Ela - Ao Vivo",
+    artist: "Murilo Huff, Matheus Fernandes",
+    embed: "https://open.spotify.com/embed/track/7az7NyQSqKGs3sXFlTCAr4",
+    mode: "brazil"
+  },
+  {
+    title: "Última Saudade (Ao Vivo)",
+    artist: "Henrique & Juliano",
+    embed: "https://open.spotify.com/embed/track/1tmD4Xpd1YNSGCG5AYqHDk",
+    mode: "brazil"
+  },
+  {
+    title: "Cheiro De Culpado - Ao Vivo",
+    artist: "Júnior e Cézar",
+    embed: "https://open.spotify.com/embed/track/6bor3RIvmpmz5c435liCs9",
+    mode: "brazil"
+  },
+  {
+    title: "GRWM",
+    artist: "Mc Iguinho Ct, Dj Aladin GDB, MC Willian, MC LUUKY, MC GP, DU'L",
+    embed: "https://open.spotify.com/embed/track/4BcymWo7t3t27RNb9mbNFx",
+    mode: "brazil"
+  },
+  {
+    title: "Lembrança Boa",
+    artist: "Pedro e Benicio",
+    embed: "https://open.spotify.com/embed/track/34Kc1t0lNHHH0OYIvFCWFh",
+    mode: "brazil"
+  },
+  {
+    title: "Plano C - Ao Vivo",
+    artist: "Zé Neto & Cristiano",
+    embed: "https://open.spotify.com/embed/track/6xQwzsTwW0GFeYfADodNsc",
+    mode: "brazil"
+  },
+  {
+    title: "Telefone Sem Fio - Ao Vivo",
+    artist: "Mari Fernandez",
+    embed: "https://open.spotify.com/embed/track/0mo4IFJlaejAEzwUmyOyTD",
+    mode: "brazil"
+  },
+  {
+    title: "Menos Foco Mais Ansiedade (Ce Ta Nervosa)",
+    artist: "dj andreoli, Mc Jacaré, MC Ryan SP, MC LUUKY, Mc Lele JP, ZANOLINI",
+    embed: "https://open.spotify.com/embed/track/5ooFbBHL6xleehCpWACc9M",
+    mode: "brazil"
+  },
+  {
+    title: "Pegada Bruta",
+    artist: "CountryBeat, Mariana Fagundes",
+    embed: "https://open.spotify.com/embed/track/4h11awcqKWkbNQMste9eKa",
+    mode: "brazil"
+  },
+  {
+    title: "Dois Gumes (Ao Vivo)",
+    artist: "Felipe e Rodrigo",
+    embed: "https://open.spotify.com/embed/track/6Exec6nPRIwvAEu3N8pVnT",
+    mode: "brazil"
+  },
+  {
+    title: "OLHA A MORAL - Ao Vivo",
+    artist: "Luan Santana",
+    embed: "https://open.spotify.com/embed/track/5pf1m4jd25Z23seuTewHv3",
+    mode: "brazil"
+  },
+  {
+    title: "Mulher Nunca Foi Pra Menino - Ao Vivo",
+    artist: "Danilo e Davi",
+    embed: "https://open.spotify.com/embed/track/60fJy1RTf7LaxcKbiX2oeq",
+    mode: "brazil"
+  },
+  {
+    title: "Cuidar de Mim - Ao Vivo",
+    artist: "Felipe e Rodrigo",
+    embed: "https://open.spotify.com/embed/track/56frtLalKaEVLqIIfqrurh",
+    mode: "brazil"
+  },
+  {
+    title: "Resenha dos Amigos 2.0 (Especial)",
+    artist: "DG e Batidão Stronda, Iguzin, DLIMA7",
+    embed: "https://open.spotify.com/embed/track/7wW8HwFnKatnDBIFmbOLc5",
+    mode: "brazil"
+  },
+  {
+    title: "Apaga Apaga Apaga - Ao Vivo",
+    artist: "Danilo e Davi",
+    embed: "https://open.spotify.com/embed/track/17tg01y3RhlfRKMnd333yL",
+    mode: "brazil"
+  },
+  {
+    title: "Exigente",
+    artist: "Deu Bão, Luan Pereira, Bison e Comassetto",
+    embed: "https://open.spotify.com/embed/track/3y1DTmkETpAhDePWF7Uiis",
+    mode: "brazil"
+  },
+  {
+    title: "Tubarões - Ao Vivo",
+    artist: "Diego & Victor Hugo",
+    embed: "https://open.spotify.com/embed/track/6tUdNbB9aYbX0sUDXOzX1u",
+    mode: "brazil"
+  },
+  {
+    title: "Nem Balancei",
+    artist: "João Gustavo e Murilo, Panda",
+    embed: "https://open.spotify.com/embed/track/05DdX8vwi9kiPbWr3fkeZp",
+    mode: "brazil"
+  },
+  {
+    title: "Primavera",
+    artist: "Jorge & Mateus",
+    embed: "https://open.spotify.com/embed/track/3qe1l1SXlr1Vamkt0h3G9b",
+    mode: "brazil"
+  },
+  {
+    title: "SET BOCA 09",
+    artist: "MC Ryan SP, MC Meno K, MC GP, Dj Daltin no Beat, MC Jvila, Mc Lele JP",
+    embed: "https://open.spotify.com/embed/track/7By1xSEpnisnvOK6CvrEk1",
+    mode: "brazil"
+  },
+  {
+    title: "Saudade Estranha - Du Nada - Ao Vivo",
+    artist: "Murilo Huff",
+    embed: "https://open.spotify.com/embed/track/2YwupCiayMlumvtFwToiVG",
+    mode: "brazil"
+  },
+  {
+    title: "Me Fala Qual Necessidade - Ao Vivo",
+    artist: "Henry Freitas",
+    embed: "https://open.spotify.com/embed/track/10a26720hpdHY8JVsHrrdQ",
+    mode: "brazil"
+  },
+  {
+    title: "Beatriz",
+    artist: "2ZDinizz, Leborato, HHR",
+    embed: "https://open.spotify.com/embed/track/3RDv5uDgHJS8wBdPkoCXUF",
+    mode: "brazil"
+  },
+  {
+    title: "QUANDO EU TOMO GIN DE 10",
+    artist: "Mc Neguinho do Morro, MC NINA",
+    embed: "https://open.spotify.com/embed/track/5xebls1ZOUqKDVVwQA5YDG",
+    mode: "brazil"
+  },
+  {
+    title: "Deixe Me Ir - Acústico",
+    artist: "1Kilo",
+    embed: "https://open.spotify.com/embed/track/2srL4DYBekshpbprS6H0mO",
+    mode: "brazil"
+  },
+  {
+    title: "Contagem Regressiva 2",
+    artist: "Mc IG, MC Ryan SP, Menó Prodígio, MC Meno K, MC Jvila, Mc Lele JP",
+    embed: "https://open.spotify.com/embed/track/20XfYXeABLuSrsZvmDG4Ef",
+    mode: "brazil"
+  },
+  {
+    title: "Mente Barulhenta",
+    artist: "Mc IG, Mc Lele JP, DJ Oreia, DJ Noiskita",
+    embed: "https://open.spotify.com/embed/track/2364CtKIeJNVUnZZHKrzIr",
+    mode: "brazil"
+  },
+  {
+    title: "Flower In A Hurricane",
+    artist: "Justice, Tame Impala, SZA, King Gizzard & The Lizard Wizard",
+    embed: "https://open.spotify.com/embed/track/4HCOHRCSQelz2GPX8iTamO",
+    mode: "international"
+  },
+  {
+    title: "Stop The Wedding!",
+    artist: "Ashe",
+    embed: "https://open.spotify.com/embed/track/7MOO89Qv9AV7VZkt5mcqA8",
+    mode: "international"
+  },
+  {
+    title: "BbY WOW",
+    artist: "KAROL G, Judeline, rusowsky",
+    embed: "https://open.spotify.com/embed/track/3h5T5JypYU7huFiVYhv1dr",
+    mode: "international"
+  },
+  {
+    title: "Housewife",
+    artist: "Tate McRae",
+    embed: "https://open.spotify.com/embed/track/2sFepQNyl1WjpROruP8bJ0",
+    mode: "international"
+  },
+  {
+    title: "the cure",
+    artist: "Olivia Rodrigo",
+    embed: "https://open.spotify.com/embed/track/55pBIZO1cqoldeqpp5WR7H",
+    mode: "international"
+  },
+  {
+    title: "Suzuki (from GTAVI: The Album)",
+    artist: "Fuerza Regida",
+    embed: "https://open.spotify.com/embed/track/6VDw2mGBIa4csypjOhS6JT",
+    mode: "international"
+  },
+  {
+    title: "Nicole Kidman",
+    artist: "ADÉLA",
+    embed: "https://open.spotify.com/embed/track/70cHKK8bHAfJrOGVnfRG9J",
+    mode: "international"
+  },
+  {
+    title: "Babydoll",
+    artist: "Jamie Miller",
+    embed: "https://open.spotify.com/embed/track/1o9mAOmNm3wT2NdyGV1Ard",
+    mode: "international"
+  },
+  {
+    title: "Ain't In LA",
+    artist: "ADÉLA",
+    embed: "https://open.spotify.com/embed/track/6U9VpmP3dEinuezxCJ2Zg9",
+    mode: "international"
+  },
+  {
+    title: "The One That Got Away",
+    artist: "Katy Perry",
+    embed: "https://open.spotify.com/embed/track/2009X8GyWTqyxIdzAEYW6N",
+    mode: "international"
+  },
+  {
+    title: "Earrings",
+    artist: "Malcolm Todd",
+    embed: "https://open.spotify.com/embed/track/0eAuGrXyGFYwur9ARUe7LJ",
+    mode: "international"
+  },
+  {
+    title: "Just Give Me a Reason",
+    artist: "P!nk, Nate Ruess",
+    embed: "https://open.spotify.com/embed/track/1mKXFLRA179hdOWQBwUk9e",
+    mode: "international"
+  },
+  {
+    title: "stupid song",
+    artist: "Olivia Rodrigo",
+    embed: "https://open.spotify.com/embed/track/49j6SvuvWfbEKZKzsHCdLJ",
+    mode: "international"
+  },
+  {
+    title: "Man I Need",
+    artist: "Olivia Dean",
+    embed: "https://open.spotify.com/embed/track/1qbmS6ep2hbBRaEZFpn7BX",
+    mode: "international"
+  },
+  {
+    title: "Great Expectation",
+    artist: "SIENNA SPIRO",
+    embed: "https://open.spotify.com/embed/track/7ujApz6iFP3PmKIDGcaGbe",
+    mode: "international"
+  },
+  {
+    title: "Choosin' Texas",
+    artist: "Ella Langley",
+    embed: "https://open.spotify.com/embed/track/7scFxt9VhL4FJwuPSfRlfN",
+    mode: "international"
+  },
+  {
+    title: "Die With A Smile",
+    artist: "Lady Gaga, Bruno Mars",
+    embed: "https://open.spotify.com/embed/track/7so0lgd0zP2Sbgs2d7a1SZ",
+    mode: "international"
+  },
+  {
+    title: "Self Aware",
+    artist: "Temper City",
+    embed: "https://open.spotify.com/embed/track/4qW3BbQAwZsrnu8a3ZRdyT",
+    mode: "international"
+  },
+  {
+    title: "SWIM",
+    artist: "BTS",
+    embed: "https://open.spotify.com/embed/track/68lbSrXDORS51pmyjZv712",
+    mode: "international"
+  },
+  {
+    title: "Iris",
+    artist: "The Goo Goo Dolls",
+    embed: "https://open.spotify.com/embed/track/6Qyc6fS4DsZjB2mRW9DsQs",
+    mode: "international"
+  },
+  {
+    title: "Love Me Not",
+    artist: "Ravyn Lenae",
+    embed: "https://open.spotify.com/embed/track/4WFgvKVfEhb3IUAFGrutTR",
+    mode: "international"
+  },
+  {
+    title: "Treat You Better",
+    artist: "Shawn Mendes",
+    embed: "https://open.spotify.com/embed/track/3QGsuHI8jO1Rx4JWLUh9jd",
+    mode: "international"
+  },
+  {
+    title: "Loser",
+    artist: "Tame Impala",
+    embed: "https://open.spotify.com/embed/track/7bxaFZ1O3cHkgLKMsdC3xR",
+    mode: "international"
+  },
+  {
+    title: "Sailor Song",
+    artist: "Gigi Perez",
+    embed: "https://open.spotify.com/embed/track/21IYMdzTrzSe191Cy5eMap",
+    mode: "international"
+  },
+  {
+    title: "Coming Up Roses",
+    artist: "Harry Styles",
+    embed: "https://open.spotify.com/embed/track/0QPdjsMOUhwouq1NS3HwfQ",
+    mode: "international"
+  },
+  {
+    title: "Creep",
+    artist: "Radiohead",
+    embed: "https://open.spotify.com/embed/track/70LcF31zb1H0PyJoS1Sx1r",
+    mode: "international"
+  },
+  {
+    title: "Babydoll",
+    artist: "Dominic Fike",
+    embed: "https://open.spotify.com/embed/track/7yNf9YjeO5JXUE3JEBgnYc",
+    mode: "international"
+  },
+  {
+    title: "Olimpo",
+    artist: "Neton Vega, Fuerza Regida",
+    embed: "https://open.spotify.com/embed/track/0vGKL7wzfkhzGEJScbYt7N",
+    mode: "international"
+  },
+  {
+    title: "Alfaaz",
+    artist: "Hamza Malik, Zain Zohaib",
+    embed: "https://open.spotify.com/embed/track/0tW2gwaRzFQQrgr2UCO56G",
+    mode: "international"
+  },
+  {
+    title: "One Of The Girls",
+    artist: "The Weeknd, JENNIE, Lily-Rose Depp",
+    embed: "https://open.spotify.com/embed/track/7CyPwkp0oE8Ro9Dd5CUDjW",
+    mode: "international"
+  },
+  {
+    title: "hate that i made you love me",
+    artist: "Ariana Grande",
+    embed: "https://open.spotify.com/embed/track/3iy2QuCtCzpWnR6tia39AB",
+    mode: "international"
+  },
+  {
+    title: "Ordinary",
+    artist: "Alex Warren",
+    embed: "https://open.spotify.com/embed/track/2RkZ5LkEzeHGRsmDqKwmaJ",
+    mode: "international"
+  },
+  {
+    title: "BIRDS OF A FEATHER",
+    artist: "Billie Eilish",
+    embed: "https://open.spotify.com/embed/track/6dOtVTDdiauQNBQEDOtlAB",
+    mode: "international"
+  },
+  {
+    title: "Cinderella",
+    artist: "Mac Miller, Ty Dolla $ign",
+    embed: "https://open.spotify.com/embed/track/2lpygKqzPFtItQ4ss3cgfb",
+    mode: "international"
+  },
+  {
+    title: "Shotta's.",
+    artist: "Season 25",
+    embed: "https://open.spotify.com/embed/track/1ApUYfDejOBvrTnar2Wyf3",
+    mode: "international"
+  },
+  {
+    title: "Bring Me To Life",
+    artist: "Evanescence",
+    embed: "https://open.spotify.com/embed/track/0COqiPhxzoWICwFCS4eZcp",
+    mode: "international"
+  },
+  {
+    title: "So Easy (To Fall In Love)",
+    artist: "Olivia Dean",
+    embed: "https://open.spotify.com/embed/track/6sGIMrtIzQjdzNndVxe397",
+    mode: "international"
+  },
+  {
+    title: "Cuando No Era Cantante RMX - Remix",
+    artist: "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
+    embed: "https://open.spotify.com/embed/track/56V7nzrqr6Sq1uFym4odwa",
+    mode: "international"
+  },
+  {
+    title: "Dai Dai",
+    artist: "Shakira, Burna Boy",
+    embed: "https://open.spotify.com/embed/track/0kosUz0jePvjiz4ctmR6wL",
+    mode: "international"
+  },
+  {
+    title: "Go Easy (from GTAVI: The Album)",
+    artist: "Dua Lipa",
+    embed: "https://open.spotify.com/embed/track/7koaKeYj2Xkw1vItkRUlX4",
+    mode: "international"
+  },
+  {
+    title: "Sure Thing",
+    artist: "Miguel",
+    embed: "https://open.spotify.com/embed/track/0JXXNGljqupsJaZsgSbMZV",
+    mode: "international"
+  },
+  {
+    title: "drop dead",
+    artist: "Olivia Rodrigo",
+    embed: "https://open.spotify.com/embed/track/3fRCAPMMZ8l8P9YKI6OCzD",
+    mode: "international"
+  },
+  {
+    title: "Risk It All",
+    artist: "Bruno Mars",
+    embed: "https://open.spotify.com/embed/track/5y2ijHECwFYWqcAHKTZgzD",
+    mode: "international"
+  },
+  {
+    title: "WILDFLOWER",
+    artist: "Billie Eilish",
+    embed: "https://open.spotify.com/embed/track/3QaPy1KgI7nu9FJEQUgn6h",
+    mode: "international"
+  },
+  {
+    title: "No Scrubs",
+    artist: "TLC",
+    embed: "https://open.spotify.com/embed/track/1KGi9sZVMeszgZOWivFpxs",
+    mode: "international"
+  },
+  {
+    title: "That's What I Like",
+    artist: "Bruno Mars",
+    embed: "https://open.spotify.com/embed/track/0KKkJNfGyhkQ5aFogxQAPU",
+    mode: "international"
+  },
+  {
+    title: "UNETHICAL",
+    artist: "Faouzia",
+    embed: "https://open.spotify.com/embed/track/7G8EmDx7L5zRHb6rBJDqEG",
+    mode: "international"
+  },
+  {
+    title: "The Fate of Ophelia",
+    artist: "Taylor Swift",
+    embed: "https://open.spotify.com/embed/track/53iuhJlwXhSER5J2IYYv1W",
+    mode: "international"
+  },
+  {
+    title: "Raindance",
+    artist: "Dave, Tems",
+    embed: "https://open.spotify.com/embed/track/3oTuTpF1F3A7rEC6RKsMRz",
+    mode: "international"
+  },
+  {
+    title: "Dilruba Dilnasheen",
+    artist: "Rito Riba, Siddhant Kaushal",
+    embed: "https://open.spotify.com/embed/track/3ZhV3K4tmdYofyLKPS5KqF",
+    mode: "international"
+  }
 ];
 
 
