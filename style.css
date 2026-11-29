@@ -1143,3 +1143,33 @@ iframe {
 @media (max-width: 480px) {
   .edition-btn { font-size: 14px; padding: 11px 8px; }
 }
+
+/* biblioteca de músicas */
+.library-link {
+  margin: 0 0 18px;
+  background: transparent;
+  border: 1px dashed rgba(167,123,255,.5);
+  color: #ddd3ff;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 11px 18px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+.library-link:hover { background: rgba(138,77,255,.18); }
+.library-screen { align-items: stretch; width: 100%; max-width: 560px; margin: 0 auto; padding: 16px; box-sizing: border-box; text-align: left; }
+.lib-back { align-self: flex-start; background: none; border: 0; color: #c4b5fd; font-weight: 700; font-size: 15px; cursor: pointer; padding: 6px 0; }
+.lib-title { margin: 6px 0 12px; font-size: 24px; color: #fff; }
+.lib-search { width: 100%; box-sizing: border-box; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.08); color: #fff; font-size: 16px; margin-bottom: 10px; }
+.lib-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.lib-chip { border: 1px solid rgba(167,123,255,.35); background: rgba(138,77,255,.12); color: #fff; font-weight: 700; font-size: 13px; padding: 7px 12px; border-radius: 999px; cursor: pointer; }
+.lib-chip.on { background: #8a4dff; border-color: #a77bff; }
+.lib-count { color: #aab0d0; font-size: 13px; margin: 6px 0 8px; }
+.lib-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.lib-row { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; background: rgba(255,255,255,.06); }
+.lib-n { color: #8f95b8; font-size: 12px; min-width: 30px; font-variant-numeric: tabular-nums; }
+.lib-info { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.lib-info b { color: #fff; font-size: 14px; overflow-wrap: anywhere; }
+.lib-info small { color: #aab0d0; font-size: 12px; overflow-wrap: anywhere; }
+.lib-play { color: #c4b5fd; font-weight: 700; font-size: 13px; text-decoration: none; padding: 6px 8px; }
+.lib-empty { color: #aab0d0; text-align: center; padding: 24px 0; }
