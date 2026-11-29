@@ -3,7 +3,7 @@
 (() => {
   "use strict";
 
-  const SITE = "soundclashbr.vercel.app";
+  const SITE = "soundclash.site";
   const W = 1080;
   const H = 1920;
   const FONT = "Arial, Helvetica, sans-serif";

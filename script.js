@@ -4692,7 +4692,7 @@ function renderWinnerScreen() {
           <div class="clean-champion-artist">${champion.artist}</div>
         </div>
 
-        <p class="share-footer">soundclashbr.vercel.app</p>
+        <p class="share-footer">soundclash.site</p>
       </div>
 
       <div class="winner-actions">
@@ -4970,7 +4970,7 @@ let shareFileFor = "";
 
 function shareUrl() {
   const mode = ["brazil", "international", "general"].includes(currentMode) ? currentMode : "general";
-  return `https://${window.SoundClashCard ? SoundClashCard.SITE : "soundclashbr.vercel.app"}/${mode}`;
+  return `https://${window.SoundClashCard ? SoundClashCard.SITE : "soundclash.site"}/${mode}`;
 }
 
 function shareText() {
