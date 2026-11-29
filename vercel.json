@@ -1,7 +1,44 @@
 {
   "rewrites": [
-    { "source": "/brazil", "destination": "/" },
-    { "source": "/international", "destination": "/" },
-    { "source": "/general", "destination": "/" }
+    {
+      "source": "/general",
+      "destination": "/general.html"
+    },
+    {
+      "source": "/international",
+      "destination": "/international.html"
+    },
+    {
+      "source": "/brazil",
+      "destination": "/brazil.html"
+    },
+    {
+      "source": "/forro",
+      "destination": "/forro.html"
+    },
+    {
+      "source": "/funk",
+      "destination": "/funk.html"
+    },
+    {
+      "source": "/trap",
+      "destination": "/trap.html"
+    },
+    {
+      "source": "/rock-br",
+      "destination": "/rock-br.html"
+    },
+    {
+      "source": "/hiphop",
+      "destination": "/hiphop.html"
+    },
+    {
+      "source": "/pop",
+      "destination": "/pop.html"
+    },
+    {
+      "source": "/rock",
+      "destination": "/rock.html"
+    }
   ]
 }

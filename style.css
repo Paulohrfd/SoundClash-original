@@ -1108,3 +1108,38 @@ iframe {
   .clean-champion-name { font-size: 20px; min-height: 0; padding: 12px 14px; }
   .clean-champion-artist { font-size: 15px; }
 }
+
+/* edições especiais */
+.editions-title {
+  margin: 4px 0 10px;
+  font-size: 15px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #c4b5fd;
+}
+.edition-buttons {
+  width: 100%;
+  max-width: 480px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.edition-btn {
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1px solid rgba(167,123,255,.35);
+  background: rgba(138,77,255,.14);
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px 10px;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: background .14s ease, transform .14s ease;
+}
+.edition-btn:hover { background: rgba(138,77,255,.3); transform: translateY(-1px); }
+.edition-btn:active { transform: scale(.98); }
+@media (max-width: 480px) {
+  .edition-btn { font-size: 14px; padding: 11px 8px; }
+}
