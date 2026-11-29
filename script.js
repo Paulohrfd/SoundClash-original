@@ -5171,6 +5171,72 @@ function openRoute(slug) {
   window.location.href = "/" + slug;
 }
 
+/* ---------- Biblioteca: todas as músicas do jogo ---------- */
+let showLibrary = false;
+const library = { mode: "all", edition: "", query: "" };
+
+function escapeText(value) {
+  return String(value).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function libraryTracks() {
+  const norm = v => String(v).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const q = norm(library.query.trim());
+  let list = library.edition ? SoundClashEditions.select(library.edition, tracks) : tracks;
+  if (library.mode !== "all") list = list.filter(t => t.mode === library.mode);
+  if (q) list = list.filter(t => norm(`${t.title} ${t.artist}`).includes(q));
+  return list;
+}
+
+function renderLibraryList() {
+  const list = libraryTracks();
+  const rows = list.map((t, i) => {
+    const id = (String(t.embed).match(/track\/([A-Za-z0-9]{22})/) || [])[1] || "";
+    return `<li class="lib-row">
+      <span class="lib-n">${i + 1}</span>
+      <span class="lib-info"><b>${escapeText(t.title)}</b><small>${escapeText(t.artist)} · ${t.mode === "brazil" ? "Brasil" : "Internacional"}</small></span>
+      <a class="lib-play" href="https://open.spotify.com/track/${id}" target="_blank" rel="noopener">Ouvir</a>
+    </li>`;
+  }).join("");
+  return `<div class="lib-count">${list.length} de ${tracks.length} músicas</div>
+    ${rows ? `<ul class="lib-list">${rows}</ul>` : `<p class="lib-empty">Nenhuma música encontrada.</p>`}`;
+}
+
+function updateLibrary() {
+  const box = document.getElementById("libraryList");
+  if (box) box.innerHTML = renderLibraryList();
+  document.querySelectorAll("[data-lib-mode]").forEach(b => b.classList.toggle("on", b.dataset.libMode === library.mode));
+  document.querySelectorAll("[data-lib-ed]").forEach(b => b.classList.toggle("on", b.dataset.libEd === library.edition));
+}
+
+function openLibrary() {
+  showLibrary = true;
+  render();
+  window.scrollTo(0, 0);
+}
+
+function closeLibrary() {
+  showLibrary = false;
+  render();
+}
+
+function setLibraryMode(mode) { library.mode = mode; updateLibrary(); }
+function setLibraryEdition(slug) { library.edition = library.edition === slug ? "" : slug; updateLibrary(); }
+function setLibraryQuery(value) { library.query = value; updateLibrary(); }
+
+function renderLibraryScreen() {
+  const modes = [["all", "Todas"], ["brazil", "Brasileiras"], ["international", "Internacionais"]];
+  return `
+    <div class="start-screen library-screen">
+      <button class="lib-back" onclick="closeLibrary()">← Voltar</button>
+      <h2 class="lib-title">Todas as músicas</h2>
+      <input class="lib-search" type="search" placeholder="Buscar música ou artista" aria-label="Buscar música ou artista" value="${escapeText(library.query)}" oninput="setLibraryQuery(this.value)">
+      <div class="lib-chips">${modes.map(([v, l]) => `<button class="lib-chip" data-lib-mode="${v}" onclick="setLibraryMode('${v}')">${l}</button>`).join("")}</div>
+      <div class="lib-chips">${SoundClashEditions.EDITIONS.map(e => `<button class="lib-chip" data-lib-ed="${e.slug}" onclick="setLibraryEdition('${e.slug}')">${e.emoji} ${e.name}</button>`).join("")}</div>
+      <div id="libraryList">${renderLibraryList()}</div>
+    </div>`;
+}
+
 function renderStartScreen() {
   return `
     <div class="start-screen hero-screen">
@@ -5190,6 +5256,8 @@ function renderStartScreen() {
       <div class="edition-buttons">
         ${SoundClashEditions.EDITIONS.map(r => `<button class="edition-btn" onclick="openRoute('${r.slug}')"><span>${r.emoji}</span> ${r.name}</button>`).join("")}
       </div>
+
+      <button class="library-link" onclick="openLibrary()">📋 Ver todas as músicas (${tracks.length})</button>
 
       <div class="home-ranking-wrap">
         ${renderRankingBlock()}
@@ -5401,7 +5469,8 @@ function render() {
   if (!game) return;
 
   if (!started) {
-    game.innerHTML = renderStartScreen();
+    game.innerHTML = showLibrary ? renderLibraryScreen() : renderStartScreen();
+    if (showLibrary) updateLibrary();
     return;
   }
 
